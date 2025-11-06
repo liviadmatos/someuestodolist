@@ -39,3 +39,5 @@ Para rodar o projeto localmente, siga os passos abaixo:
 ---
 
 **Nota:** Este projeto utiliza o `localStorage`, portanto, os dados são salvos apenas no seu navegador e não em um banco de dados externo. Se você limpar os dados do seu navegador, as tarefas serão perdidas.
+
+Link Vercel: https://es-to-do-livia.vercel.app/
